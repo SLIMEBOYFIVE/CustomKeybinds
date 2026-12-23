@@ -1,1 +1,15 @@
-PLACEHOLDER_WILL_REPLACE
+"geode": "6.0.0",
+"gd": {
+  "win": "2.2091",
+  "android": "2.2091",
+  "mac": "2.2091",
+  "ios": "2.2091"
+},
+"version": "v2.3.0",
+"id": "slimeboyfive.custom-keybinds",
+"name": "Custom Keybinds (2.2091)",
+"developer": "SLIMEBOYFIVE (port) / Geode Team (original)",
+"description": "Community port of Custom Keybinds for GD 2.2091 / Geode 6. Enables customizing vanilla keybinds on iOS & Android (and PC). Original by Geode Team.",
+"links": {
+  "source": "https://github.com/SLIMEBOYFIVE/CustomKeybinds"
+}
